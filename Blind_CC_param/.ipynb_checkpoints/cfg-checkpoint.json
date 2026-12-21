@@ -1,0 +1,72 @@
+{
+  "data": {
+    "fits_path": "/data2/moltzer/HadeanEarths2/betapicb_spectra_individual_epochs.fits",
+    "dates": [
+      "20241016",
+      "20241021",
+      "20250126",
+      "20250110",
+      "20250107",
+      "20250228",
+      "20250304",
+      "20250308",
+      "20250226",
+      "20250320",
+      "20250325"
+    ],
+    "time_key": "MJD-OBS",
+    "chips": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "template": {
+    "path": "/data2/moltzer/HadeanEarths2/cloudy_Hadean_moon_model_2e-6_conv.fits",
+    "hdu": 1,
+    "wave_col": "WAVELENGTH",
+    "flux_col": "FLUX",
+    "flux_to_per_nm": 1.0,
+    "continuum_percentile": 99.0,
+    "continuum_window": 1500
+  },
+  "injection": {
+    "scale": 1.0,
+    "R_moon_rearth": 5.0,
+    "R_planet_rjup": 1.37,
+    "M_planet_mjup": 11.73,
+    "T_planet": 1629.0,
+    "P_days": 4.29,
+    "phi0": 0.43,
+    "inc_deg": 60.0,
+    "v_sys": 0.0,
+    "dilute_by_continuum": true,
+    "chips": null
+  },
+  "analysis": {
+    "reference": "original",
+    "v_window": 100000.0,
+    "v_step": 1000.0,
+    "resolution": 100000.0
+  },
+  "grid": {
+    "kp_min": 0.0,
+    "kp_max": 50000.0,
+    "kp_step": 500.0,
+    "p_min_days": 1.0,
+    "p_max_days": 10.0,
+    "max_rv_err": 1000.0,
+    "n_P": null,
+    "n_phi0": null,
+    "insert_truth": false
+  },
+  "run": {
+    "run_control": true,
+    "keep_cube": false,
+    "rv_tol": 1500.0,
+    "seed": 0
+  }
+}
